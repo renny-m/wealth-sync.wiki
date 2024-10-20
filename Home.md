@@ -1,6 +1,6 @@
 # WealthSync
 
-## やりたいこと（⚒️試行錯誤中）
+## やりたいこと
 
 - スプレッドシートで作成した資産管理ツールをWEBアプリ化する
 - アプリ化を行う上で、RubyやTypeScript等の言語を習得する（生成AIを活用して効率的に学習する）
@@ -34,10 +34,9 @@
 ---
 
 # TODOリスト
-
-- [ ] 開発ロードマップ作成
 - [ ] GitHubリポジトリ作成
 - [ ] GitHub連携、各種設定
+- [ ] Rails環境構築
+- [ ] GitHubにpushできることを確認（railsで作成したアプリの初期ソースをfirst comitt）
 - [ ] [bolt.new](http://bolt.new) 試してみる（AIで簡単に成果物イメージを作成できないか？）
 - [ ] ProgateでRailsの基礎を学習
-- [ ] GitHubプロジェクト作成
